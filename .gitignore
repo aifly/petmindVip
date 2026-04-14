@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+.next/
+data/chroma_db/
+*.db
+logs/
+.DS_Store
+backend/data/blacklist.json
+backend/data/chroma_db/
+ssl/
+*.pem
+*.key
+*.crt

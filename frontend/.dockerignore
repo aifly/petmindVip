@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+__pycache__
+*.pyc
+data/chroma_db
+venv
+.env
+*.log

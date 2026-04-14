@@ -1,0 +1,437 @@
+2026-04-10 14:56:43 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 14:56:43 | INFO     | petguard | 以开发模式启动 PetGuard AI...
+2026-04-10 14:56:49 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 14:56:50 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 14:56:50 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 14:56:50 | INFO     | petguard | 正在构建知识库...
+2026-04-10 14:56:50 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 0
+2026-04-10 14:56:50 | INFO     | petguard | 开始构建知识库...
+2026-04-10 14:56:50 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 14:56:50 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 14:56:50 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 14:56:50 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 14:56:50 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 14:56:55 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 14:56:55 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 14:56:55 | INFO     | petguard | 知识库构建完成
+2026-04-10 14:56:55 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 14:56:55 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 14:56:55 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 14:56:55 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 14:56:55 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 14:56:55 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:00:40 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:00:40 | INFO     | petguard | 以开发模式启动 PetGuard AI...
+2026-04-10 15:00:46 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:00:46 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:00:46 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:00:46 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:00:47 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:00:47 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:00:47 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:00:47 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:00:47 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:00:47 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:00:47 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:00:51 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:00:51 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:00:51 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:00:52 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:00:52 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:00:52 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:00:52 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:00:52 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:00:52 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:00:52 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:00:52 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:01:19 | INFO     | petguard | 接收到审计请求，文件名: petfood.jpg，类型: image/jpeg
+2026-04-10 15:01:19 | INFO     | petguard | 图片读取完成，大小: 107478 字节
+2026-04-10 15:01:19 | INFO     | petguard | 开始执行审计流水线...
+2026-04-10 15:01:19 | INFO     | petguard | 第一步：OCR 识别成分标签图片
+2026-04-10 15:01:19 | INFO     | petguard | 正在调用 GLM-4V-Flash 进行 OCR 识别...
+2026-04-10 15:01:24 | INFO     | petguard | OCR 识别成功，文本长度: 174
+2026-04-10 15:01:24 | INFO     | petguard | OCR 识别完成，提取文本长度: 174
+2026-04-10 15:01:24 | INFO     | petguard | 第二步：从 OCR 文本中提取成分列表
+2026-04-10 15:01:24 | INFO     | petguard | 正在使用 LLM 提取成分列表...
+2026-04-10 15:01:28 | ERROR    | petguard | 成分列表 JSON 解析失败，原始内容: ```json
+[
+    "Thoming",
+    "Booa",
+    "Saroes",
+    "Togpmaduhl",
+    "tacU6",
+    "menhun",
+    "BUn",
+    "mmuv",
+    "ires",
+    "BaW",
+    "sanfedlora",
+    "Xhrquiflh",
+    "hitmic"
+]
+```
+由于您提供的OCR结果似乎不是关于宠物食品成分的信息，因此我无法直接从中提取出宠物食品成分的名称。如果您能提供更准确的成分列表或相关信息，我可以帮助您生成一个正确的JSON数组。，错误: Extra data: line 16 column 1 (char 184)
+2026-04-10 15:01:28 | ERROR    | petguard | 审计流水线执行失败: 成分提取结果解析失败: Extra data: line 16 column 1 (char 184)
+2026-04-10 15:01:28 | ERROR    | petguard | 审计处理失败: 成分提取结果解析失败: Extra data: line 16 column 1 (char 184)
+2026-04-10 15:04:07 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 15:04:11 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:11 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:11 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:04:11 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:04:12 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:12 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:04:12 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:04:12 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:04:12 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:04:12 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:04:12 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:04:16 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:04:16 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:04:16 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:04:17 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:04:17 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:04:17 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:04:17 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:17 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:04:17 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:04:17 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:04:17 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:04:17 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 15:04:21 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:21 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:21 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:04:21 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:04:22 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:22 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:04:22 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:04:22 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:04:22 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:04:22 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:04:22 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:04:26 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:04:26 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:04:26 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:04:27 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:04:27 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:04:27 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:04:27 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:27 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:04:27 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:04:27 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:04:27 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:04:27 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 15:04:32 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:32 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:04:32 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:04:32 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:04:33 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:33 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:04:33 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:04:33 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:04:33 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:04:33 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:04:33 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:04:37 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:04:37 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:04:37 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:04:38 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:04:38 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:04:38 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:04:38 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:04:38 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:04:38 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:04:38 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:04:38 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:39:52 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:39:52 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:39:52 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:39:53 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:39:53 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:39:53 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:39:53 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:39:53 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:39:53 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:39:53 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:39:58 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:39:58 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:39:58 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:39:59 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:39:59 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:39:59 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:39:59 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:39:59 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:39:59 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:39:59 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:39:59 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:39:59 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 15:50:31 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 15:50:31 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 15:50:31 | INFO     | petguard | 正在构建知识库...
+2026-04-10 15:50:32 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:50:32 | INFO     | petguard | 开始构建知识库...
+2026-04-10 15:50:32 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 15:50:32 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 15:50:32 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 15:50:32 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 15:50:32 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 15:50:37 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 15:50:37 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 15:50:37 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 15:50:38 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 15:50:38 | INFO     | petguard | 知识库构建完成
+2026-04-10 15:50:38 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 15:50:38 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 15:50:38 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 15:50:38 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 15:50:38 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 15:50:38 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 15:50:38 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 16:14:26 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 16:14:26 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 16:14:26 | INFO     | petguard | 正在构建知识库...
+2026-04-10 16:14:27 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:14:27 | INFO     | petguard | 开始构建知识库...
+2026-04-10 16:14:27 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 16:14:27 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 16:14:27 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 16:14:27 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 16:14:27 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 16:14:35 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 16:14:35 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 16:14:35 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 16:14:35 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 16:14:35 | INFO     | petguard | 知识库构建完成
+2026-04-10 16:14:35 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 16:14:36 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:14:36 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 16:14:36 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 16:14:36 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 16:14:36 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 16:15:13 | INFO     | petguard | 接收到审计请求，文件名: petfood_label.jpg，类型: image/jpeg
+2026-04-10 16:15:13 | INFO     | petguard | 图片读取完成，大小: 27645 字节
+2026-04-10 16:15:13 | INFO     | petguard | 开始执行审计流水线...
+2026-04-10 16:15:13 | INFO     | petguard | 第一步：OCR 识别成分标签图片
+2026-04-10 16:15:13 | INFO     | petguard | 正在调用 GLM-4V-Flash 进行 OCR 识别...
+2026-04-10 16:15:19 | INFO     | petguard | OCR 识别成功，文本长度: 407
+2026-04-10 16:15:19 | INFO     | petguard | OCR 识别完成，提取文本长度: 407
+2026-04-10 16:15:19 | INFO     | petguard | 第二步：从 OCR 文本中提取成分列表
+2026-04-10 16:15:19 | INFO     | petguard | 正在使用 LLM 提取成分列表...
+2026-04-10 16:15:27 | INFO     | petguard | 成功提取 20 个成分: ['Chicken Meal', 'Brown Rice', 'Peas', 'Chicken Fat', 'Dried Beet Pulp', 'Flaxseed', 'Natural Flavor', 'Dried Egg Product', 'Salt', 'Potassium Chloride', 'Choline Chloride', 'Zinc Sulfate', 'Iron Sulfate', 'Vitamin E Supplement', 'Vitamin A Supplement', 'BHA', 'Ethoxyquin', 'Menadione Sodium Bisulfite', 'Propylene Glycol', 'Artificial Colors']
+2026-04-10 16:15:27 | INFO     | petguard | 成分提取完成，共识别 20 个成分: ['Chicken Meal', 'Brown Rice', 'Peas', 'Chicken Fat', 'Dried Beet Pulp', 'Flaxseed', 'Natural Flavor', 'Dried Egg Product', 'Salt', 'Potassium Chloride', 'Choline Chloride', 'Zinc Sulfate', 'Iron Sulfate', 'Vitamin E Supplement', 'Vitamin A Supplement', 'BHA', 'Ethoxyquin', 'Menadione Sodium Bisulfite', 'Propylene Glycol', 'Artificial Colors']
+2026-04-10 16:15:27 | INFO     | petguard | 第三步：对每个成分进行 RAG 检索
+2026-04-10 16:15:27 | INFO     | petguard | 正在对 20 个成分进行 RAG 检索...
+2026-04-10 16:15:27 | INFO     | petguard | 正在检索，查询: 'Chicken Meal'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:32 | INFO     | petguard | 正在检索，查询: 'Brown Rice'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:32 | INFO     | petguard | 正在检索，查询: 'Peas'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:32 | INFO     | petguard | 正在检索，查询: 'Chicken Fat'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:32 | INFO     | petguard | 正在检索，查询: 'Dried Beet Pulp'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:33 | INFO     | petguard | 正在检索，查询: 'Flaxseed'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:33 | INFO     | petguard | 正在检索，查询: 'Natural Flavor'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:33 | INFO     | petguard | 正在检索，查询: 'Dried Egg Product'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:33 | INFO     | petguard | 正在检索，查询: 'Salt'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:33 | INFO     | petguard | 正在检索，查询: 'Potassium Chloride'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:34 | INFO     | petguard | 正在检索，查询: 'Choline Chloride'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:34 | INFO     | petguard | 正在检索，查询: 'Zinc Sulfate'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:34 | INFO     | petguard | 正在检索，查询: 'Iron Sulfate'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:34 | INFO     | petguard | 正在检索，查询: 'Vitamin E Supplement'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:34 | INFO     | petguard | 正在检索，查询: 'Vitamin A Supplement'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:35 | INFO     | petguard | 正在检索，查询: 'BHA'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:35 | INFO     | petguard | 正在检索，查询: 'Ethoxyquin'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:35 | INFO     | petguard | 正在检索，查询: 'Menadione Sodium Bisulfite'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:35 | INFO     | petguard | 正在检索，查询: 'Propylene Glycol'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:35 | INFO     | petguard | 正在检索，查询: 'Artificial Colors'，品牌过滤: ''，top_k: 3
+2026-04-10 16:15:36 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:15:36 | INFO     | petguard | RAG 检索完成，共收集 60 条证据
+2026-04-10 16:15:36 | INFO     | petguard | RAG 检索完成，共收集 60 条证据
+2026-04-10 16:15:36 | INFO     | petguard | 第四步：生成最终审计报告
+2026-04-10 16:15:36 | INFO     | petguard | 正在生成审计报告...
+2026-04-10 16:15:38 | ERROR    | petguard | 审计报告生成 API 请求失败，状态码: 400
+2026-04-10 16:15:38 | ERROR    | petguard | 审计流水线执行失败: 审计报告 API 请求失败: 400
+2026-04-10 16:15:38 | ERROR    | petguard | 审计处理失败: 审计报告 API 请求失败: 400
+2026-04-10 16:17:00 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 16:17:00 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 16:17:00 | INFO     | petguard | 正在构建知识库...
+2026-04-10 16:17:01 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:17:01 | INFO     | petguard | 开始构建知识库...
+2026-04-10 16:17:01 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 16:17:01 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 16:17:01 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 16:17:01 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 16:17:01 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 16:19:44 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 16:19:44 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 16:19:44 | INFO     | petguard | 正在构建知识库...
+2026-04-10 16:19:45 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:19:45 | INFO     | petguard | 开始构建知识库...
+2026-04-10 16:19:45 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 16:19:45 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 16:19:45 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 16:19:45 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 16:19:45 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 16:19:45 | INFO     | petguard | 正在处理第 1 批，共 10 条文本
+2026-04-10 16:19:49 | INFO     | petguard | 第 1 批嵌入向量获取成功
+2026-04-10 16:19:49 | INFO     | petguard | 正在处理第 2 批，共 10 条文本
+2026-04-10 16:19:49 | INFO     | petguard | 第 2 批嵌入向量获取成功
+2026-04-10 16:19:49 | INFO     | petguard | 正在处理第 3 批，共 10 条文本
+2026-04-10 16:19:50 | INFO     | petguard | 第 3 批嵌入向量获取成功
+2026-04-10 16:19:50 | INFO     | petguard | 正在处理第 4 批，共 10 条文本
+2026-04-10 16:19:50 | INFO     | petguard | 第 4 批嵌入向量获取成功
+2026-04-10 16:19:50 | INFO     | petguard | 正在处理第 5 批，共 5 条文本
+2026-04-10 16:19:51 | INFO     | petguard | 第 5 批嵌入向量获取成功
+2026-04-10 16:19:51 | INFO     | petguard | 全部 45 条嵌入向量获取成功
+2026-04-10 16:19:51 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 16:19:51 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 16:19:51 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 16:19:51 | INFO     | petguard | 知识库构建完成
+2026-04-10 16:19:51 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 16:19:52 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:19:52 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 16:19:52 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 16:19:52 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 16:19:52 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 16:19:52 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 16:20:38 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 16:20:38 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 16:20:38 | INFO     | petguard | 正在构建知识库...
+2026-04-10 16:20:39 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:20:39 | INFO     | petguard | 开始构建知识库...
+2026-04-10 16:20:39 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 16:20:39 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 16:20:39 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 16:20:39 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 16:20:39 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 16:20:39 | INFO     | petguard | 正在处理第 1 批，共 10 条文本
+2026-04-10 16:20:43 | INFO     | petguard | 第 1 批嵌入向量获取成功
+2026-04-10 16:20:43 | INFO     | petguard | 正在处理第 2 批，共 10 条文本
+2026-04-10 16:20:43 | INFO     | petguard | 第 2 批嵌入向量获取成功
+2026-04-10 16:20:43 | INFO     | petguard | 正在处理第 3 批，共 10 条文本
+2026-04-10 16:20:44 | INFO     | petguard | 第 3 批嵌入向量获取成功
+2026-04-10 16:20:44 | INFO     | petguard | 正在处理第 4 批，共 10 条文本
+2026-04-10 16:20:44 | INFO     | petguard | 第 4 批嵌入向量获取成功
+2026-04-10 16:20:44 | INFO     | petguard | 正在处理第 5 批，共 5 条文本
+2026-04-10 16:20:45 | INFO     | petguard | 第 5 批嵌入向量获取成功
+2026-04-10 16:20:45 | INFO     | petguard | 全部 45 条嵌入向量获取成功
+2026-04-10 16:20:45 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 16:20:45 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 16:20:45 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 16:20:45 | INFO     | petguard | 知识库构建完成
+2026-04-10 16:20:45 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 16:20:45 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:20:45 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 16:20:45 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 16:20:45 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 16:20:45 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 16:20:45 | INFO     | petguard | PetGuard AI 服务关闭
+2026-04-10 16:20:57 | INFO     | petguard | 嵌入向量获取成功
+2026-04-10 16:20:57 | ERROR    | petguard | 知识库构建失败: Collection [ae54fa7d-1214-4208-a778-f43f2e19812c] does not exist.
+2026-04-10 16:20:57 | ERROR    | petguard | 服务启动初始化失败: Collection [ae54fa7d-1214-4208-a778-f43f2e19812c] does not exist.
+2026-04-10 16:42:10 | INFO     | petguard | 审计路由已注册，前缀: /api
+2026-04-10 16:42:10 | INFO     | petguard | PetGuard AI 服务启动，开始初始化...
+2026-04-10 16:42:10 | INFO     | petguard | 正在构建知识库...
+2026-04-10 16:42:12 | INFO     | petguard | 知识库管理器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:42:12 | INFO     | petguard | 开始构建知识库...
+2026-04-10 16:42:12 | INFO     | petguard | 正在加载黑名单数据: ./data/blacklist.json
+2026-04-10 16:42:12 | INFO     | petguard | 成功加载 45 条黑名单记录
+2026-04-10 16:42:12 | INFO     | petguard | 正在创建文档块，共 45 条记录
+2026-04-10 16:42:12 | INFO     | petguard | 成功创建 45 个文档块
+2026-04-10 16:42:12 | INFO     | petguard | 正在获取 45 条文本的嵌入向量
+2026-04-10 16:42:12 | INFO     | petguard | 正在处理第 1 批，共 10 条文本
+2026-04-10 16:42:16 | INFO     | petguard | 第 1 批嵌入向量获取成功
+2026-04-10 16:42:16 | INFO     | petguard | 正在处理第 2 批，共 10 条文本
+2026-04-10 16:42:17 | INFO     | petguard | 第 2 批嵌入向量获取成功
+2026-04-10 16:42:17 | INFO     | petguard | 正在处理第 3 批，共 10 条文本
+2026-04-10 16:42:17 | INFO     | petguard | 第 3 批嵌入向量获取成功
+2026-04-10 16:42:17 | INFO     | petguard | 正在处理第 4 批，共 10 条文本
+2026-04-10 16:42:18 | INFO     | petguard | 第 4 批嵌入向量获取成功
+2026-04-10 16:42:18 | INFO     | petguard | 正在处理第 5 批，共 5 条文本
+2026-04-10 16:42:18 | INFO     | petguard | 第 5 批嵌入向量获取成功
+2026-04-10 16:42:18 | INFO     | petguard | 全部 45 条嵌入向量获取成功
+2026-04-10 16:42:18 | INFO     | petguard | 检测到已有 45 条旧数据，正在清理...
+2026-04-10 16:42:18 | INFO     | petguard | 旧数据清理完成，集合已重建
+2026-04-10 16:42:19 | INFO     | petguard | 知识库构建完成！当前集合中共有 45 条文档
+2026-04-10 16:42:19 | INFO     | petguard | 知识库构建完成
+2026-04-10 16:42:19 | INFO     | petguard | 正在初始化 RAG 检索器...
+2026-04-10 16:42:19 | INFO     | petguard | 检索器初始化完成，存储目录: ./data/chroma_db，集合文档数: 45
+2026-04-10 16:42:19 | INFO     | petguard | RAG 检索器初始化完成
+2026-04-10 16:42:19 | INFO     | petguard | 正在初始化审计服务...
+2026-04-10 16:42:19 | INFO     | petguard | 审计服务初始化完成
+2026-04-10 16:42:19 | INFO     | petguard | 审计服务初始化完成并已注入路由模块
+2026-04-10 16:45:17 | INFO     | petguard | 接收到审计请求，文件名: petfood_label.jpg，类型: image/jpeg
+2026-04-10 16:45:17 | INFO     | petguard | 图片读取完成，大小: 27645 字节
+2026-04-10 16:45:17 | INFO     | petguard | 开始执行审计流水线...
+2026-04-10 16:45:17 | INFO     | petguard | 第一步：OCR 识别成分标签图片
+2026-04-10 16:45:17 | INFO     | petguard | 正在调用 GLM-4V-Flash 进行 OCR 识别...
+2026-04-10 16:45:22 | INFO     | petguard | OCR 识别成功，文本长度: 407
+2026-04-10 16:45:22 | INFO     | petguard | OCR 识别完成，提取文本长度: 407
+2026-04-10 16:45:22 | INFO     | petguard | 第二步：从 OCR 文本中提取成分列表
+2026-04-10 16:45:22 | INFO     | petguard | 正在使用 LLM 提取成分列表...
+2026-04-10 16:45:28 | INFO     | petguard | 成功提取 20 个成分: ['Chicken Meal', 'Brown Rice', 'Peas', 'Chicken Fat', 'Dried Beet Pulp', 'Flaxseed', 'Natural Flavor', 'Dried Egg Product', 'Salt', 'Potassium Chloride', 'Choline Chloride', 'Zinc Sulfate', 'Iron Sulfate', 'Vitamin E Supplement', 'Vitamin A Supplement', 'BHA', 'Ethoxyquin', 'Menadione Sodium Bisulfite', 'Propylene Glycol', 'Artificial Colors']
+2026-04-10 16:45:28 | INFO     | petguard | 成分提取完成，共识别 20 个成分: ['Chicken Meal', 'Brown Rice', 'Peas', 'Chicken Fat', 'Dried Beet Pulp', 'Flaxseed', 'Natural Flavor', 'Dried Egg Product', 'Salt', 'Potassium Chloride', 'Choline Chloride', 'Zinc Sulfate', 'Iron Sulfate', 'Vitamin E Supplement', 'Vitamin A Supplement', 'BHA', 'Ethoxyquin', 'Menadione Sodium Bisulfite', 'Propylene Glycol', 'Artificial Colors']
+2026-04-10 16:45:28 | INFO     | petguard | 第三步：对每个成分进行 RAG 检索
+2026-04-10 16:45:28 | INFO     | petguard | 正在对 20 个成分进行 RAG 检索...
+2026-04-10 16:45:28 | INFO     | petguard | 正在检索，查询: 'Chicken Meal'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:31 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:31 | INFO     | petguard | 正在检索，查询: 'Brown Rice'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:31 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:31 | INFO     | petguard | 正在检索，查询: 'Peas'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:31 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:31 | INFO     | petguard | 正在检索，查询: 'Chicken Fat'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:31 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:31 | INFO     | petguard | 正在检索，查询: 'Dried Beet Pulp'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:32 | INFO     | petguard | 正在检索，查询: 'Flaxseed'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:32 | INFO     | petguard | 正在检索，查询: 'Natural Flavor'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:32 | INFO     | petguard | 正在检索，查询: 'Dried Egg Product'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:32 | INFO     | petguard | 正在检索，查询: 'Salt'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:32 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:32 | INFO     | petguard | 正在检索，查询: 'Potassium Chloride'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:33 | INFO     | petguard | 正在检索，查询: 'Choline Chloride'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:33 | INFO     | petguard | 正在检索，查询: 'Zinc Sulfate'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:33 | INFO     | petguard | 正在检索，查询: 'Iron Sulfate'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:33 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:33 | INFO     | petguard | 正在检索，查询: 'Vitamin E Supplement'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'Vitamin A Supplement'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'BHA'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'Ethoxyquin'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'Menadione Sodium Bisulfite'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'Propylene Glycol'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:34 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:34 | INFO     | petguard | 正在检索，查询: 'Artificial Colors'，品牌过滤: ''，top_k: 3
+2026-04-10 16:45:35 | INFO     | petguard | 检索完成，返回 3 条结果
+2026-04-10 16:45:35 | INFO     | petguard | RAG 检索完成，共收集 60 条证据
+2026-04-10 16:45:35 | INFO     | petguard | RAG 检索完成，共收集 60 条证据
+2026-04-10 16:45:35 | INFO     | petguard | 第四步：生成最终审计报告
+2026-04-10 16:45:35 | INFO     | petguard | 正在生成审计报告...
+2026-04-10 16:46:19 | INFO     | petguard | 审计报告生成成功，风险评分: 90，风险等级: 危险
+2026-04-10 16:46:19 | INFO     | petguard | 审计报告生成完成，风险评分: 90，风险等级: 危险
+2026-04-10 16:46:19 | INFO     | petguard | 审计请求处理完成
